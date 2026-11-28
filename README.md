@@ -1,6 +1,6 @@
 # Gudina Fekadu
 
-Computer science & applied math at CU Boulder. I like working where hardware meets software:
+Electrical and Computer Engineering major with minors in Computer Science, Quantum Engineering & Applied Mathematics at CU Boulder. I like working where hardware meets software:
 bringing up boards, writing drivers, and building the host-side tools that talk to them.
 
 ### Projects
